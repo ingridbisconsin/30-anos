@@ -37,13 +37,13 @@ let currentPhotoIndex = 0;
 let declineAttempts = 0;
 
 const photoSources = [
-    "assets/photos/foto bebê.jpeg",
-    "assets/photos/foto primeira infância.jpeg",
-    "assets/photos/foto pai e mãe.jpeg",
+    "assets/photos/foto bebê.JPEG",
+    "assets/photos/foto primeira infância.JPEG",
+    "assets/photos/foto pai e mãe.JPEG",
     "assets/photos/eu estilo junior banheira de miojo.png",
-    "assets/photos/rata de química.jpg",
+    "assets/photos/rata de química.JPG",
     "assets/photos/tocando violão.jpg",
-    "assets/photos/trabaiando.jpeg"
+    "assets/photos/trabaiando.JPEG"
 ];
 
 const declineTexts = [
