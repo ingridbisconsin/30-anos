@@ -1,0 +1,47 @@
+@import url("./windows.css");
+@import url("./components.css");
+@import url("./responsive.css");
+
+:root {
+    --xp-blue: #245edb;
+    --xp-blue-dark: #123b9d;
+    --xp-green: #3c9b32;
+    --xp-silver: #ece9d8;
+    --taskbar-height: 46px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    overflow: hidden;
+    font-family: Tahoma, Verdana, Arial, sans-serif;
+    background: #000;
+}
+
+button,
+a {
+    font: inherit;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+}
+
+[hidden] {
+    display: none !important;
+}

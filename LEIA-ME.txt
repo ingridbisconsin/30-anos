@@ -1,0 +1,62 @@
+CONVITE DE 30 ANOS — WINDOWS XP / ANOS 2000
+
+COMO ABRIR
+1. Extraia o arquivo ZIP.
+2. Abra a pasta no VS Code.
+3. Clique duas vezes em index.html ou use a extensão Live Server.
+
+ARQUIVOS PRINCIPAIS
+- index.html: conteúdo do convite.
+- css/style.css: arquivo central dos estilos.
+- css/windows.css: boot, desktop, menu iniciar e barra de tarefas.
+- css/components.css: janelas e conteúdos.
+- css/responsive.css: adaptação para celular.
+- js/config.js: WhatsApp, mensagem e playlist.
+- js/main.js: funcionamento das janelas, galeria e botões.
+
+O QUE VOCÊ PRECISA ALTERAR
+
+1. WHATSAPP
+Abra js/config.js e altere:
+whatsappNumber: "5511999999999"
+
+Use DDI 55 + DDD + número, somente números.
+
+2. ENDEREÇO
+Abra index.html.
+Procure por:
+"Substitua este texto pelo endereço da festa."
+
+3. FOTOS
+Coloque suas fotos dentro de:
+assets/photos/
+
+Você pode:
+- substituir os arquivos foto-1.svg até foto-6.svg por imagens com o mesmo nome;
+ou
+- alterar os caminhos no index.html e no array photoSources em js/main.js.
+
+Formatos recomendados: JPG, PNG ou WEBP.
+
+4. PLAYLIST
+Abra js/config.js e coloque o link em:
+playlistUrl: ""
+
+FUNCIONALIDADES PRONTAS
+- Inicialização estilo Windows XP.
+- Tela de boas-vindas.
+- Desktop nostálgico.
+- Janelas arrastáveis no computador.
+- Botões de minimizar e fechar.
+- Barra de tarefas.
+- Menu Iniciar.
+- Convite completo.
+- Área de jogos.
+- Galeria e visualizador de fotos.
+- Perfil estilo Orkut.
+- Conversa estilo MSN.
+- Winamp decorativo.
+- Confirmação pelo WhatsApp.
+- Botão "Não" que foge e desaparece.
+- Layout responsivo.
+- Cursor normal do navegador.

@@ -1,0 +1,736 @@
+/* JANELAS */
+
+.xp-window {
+    position: absolute;
+    z-index: 20;
+    top: 90px;
+    left: 230px;
+    width: min(520px, calc(100% - 28px));
+    overflow: hidden;
+    border: 3px solid #245edb;
+    border-radius: 8px 8px 2px 2px;
+    color: #111;
+    background: #ece9d8;
+    box-shadow: 8px 10px 30px rgba(0, 0, 0, 0.43);
+}
+
+.xp-window.is-minimized {
+    display: none;
+}
+
+.centered-window {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.large-window {
+    width: min(780px, calc(100% - 28px));
+}
+
+.medium-window {
+    width: min(590px, calc(100% - 28px));
+}
+
+.photo-viewer {
+    top: 50%;
+    left: 50%;
+    width: min(700px, calc(100% - 28px));
+    transform: translate(-50%, -50%);
+}
+
+.window-titlebar {
+    display: flex;
+    min-height: 34px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3px 4px 3px 7px;
+    color: #fff;
+    background:
+        linear-gradient(
+            to bottom,
+            #3d8ef5 0,
+            #0d5bd8 18%,
+            #0648c8 80%,
+            #0038a2
+        );
+    cursor: move;
+    user-select: none;
+}
+
+.window-titlebar > div:first-child {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 6px;
+}
+
+.window-titlebar h2 {
+    overflow: hidden;
+    margin: 0;
+    font-size: 0.88rem;
+    text-overflow: ellipsis;
+    text-shadow: 1px 1px #07347d;
+    white-space: nowrap;
+}
+
+.window-controls {
+    display: flex;
+    gap: 3px;
+}
+
+.window-controls button {
+    display: grid;
+    width: 26px;
+    height: 26px;
+    place-items: center;
+    border: 2px solid #fff;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.minimize-button {
+    background: linear-gradient(to bottom right, #649cf1, #1658ba);
+}
+
+.close-button {
+    background: linear-gradient(to bottom right, #ef8a78, #c81c0c);
+}
+
+.window-menu {
+    display: flex;
+    gap: 18px;
+    padding: 5px 10px;
+    border-bottom: 1px solid #aaa69a;
+    background: #ece9d8;
+    font-size: 0.71rem;
+}
+
+.xp-primary-button,
+.xp-secondary-button {
+    display: inline-flex;
+    min-height: 34px;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 18px;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.xp-primary-button {
+    border: 1px solid #003c74;
+    color: #111;
+    background: linear-gradient(to bottom, #fff, #e1e1d8);
+    box-shadow:
+        inset 0 0 0 2px #f7f7f4,
+        1px 1px 1px rgba(0, 0, 0, 0.24);
+}
+
+.xp-secondary-button {
+    border: 1px solid #777;
+    color: #111;
+    background: linear-gradient(to bottom, #fff, #deddd4);
+}
+
+.xp-primary-button:hover,
+.xp-secondary-button:hover {
+    box-shadow:
+        inset 0 0 0 2px #fff,
+        inset 0 -3px #f6c34a;
+}
+
+
+/* MENSAGEM */
+
+.mail-content {
+    background: #fff;
+}
+
+.mail-header {
+    margin: 0;
+    padding: 15px;
+    border-bottom: 1px solid #c7c7c7;
+}
+
+.mail-header div {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+    margin-bottom: 7px;
+}
+
+.mail-header dt {
+    font-weight: 700;
+}
+
+.mail-header dd {
+    margin: 0;
+}
+
+.mail-body {
+    min-height: 190px;
+    padding: 28px;
+    text-align: center;
+}
+
+.mail-body p {
+    margin: 0 0 24px;
+    font-size: 1.05rem;
+}
+
+
+/* CONVITE */
+
+.invite-content {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    min-height: 390px;
+    background: #fff;
+}
+
+.invite-sidebar {
+    padding: 16px 12px;
+    background: linear-gradient(to bottom, #7fa5e8, #dbe8ff);
+}
+
+.sidebar-card {
+    margin-bottom: 14px;
+    padding: 12px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+}
+
+.sidebar-card p {
+    margin: 9px 0 0;
+    font-size: 0.78rem;
+}
+
+.online-status {
+    color: #1b791d;
+}
+
+.invite-main {
+    padding: 28px;
+    background:
+        radial-gradient(circle at 90% 10%, rgba(255, 100, 190, 0.18), transparent 25%),
+        #fff;
+}
+
+.invite-kicker {
+    margin: 0;
+    color: #4f62a7;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+}
+
+.invite-main h3 {
+    margin: 7px 0 15px;
+    color: #c23988;
+    font-size: 2.5rem;
+}
+
+.invite-main > p {
+    line-height: 1.6;
+}
+
+.important-box {
+    display: grid;
+    gap: 6px;
+    margin: 22px 0;
+    padding: 15px;
+    border: 2px dashed #e0a300;
+    background: #fff7c8;
+}
+
+.invite-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+/* EXPLORADOR / FOTOS */
+
+.explorer-layout {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    min-height: 440px;
+    background: #fff;
+}
+
+.explorer-sidebar {
+    padding: 15px;
+    background: linear-gradient(to bottom, #7195d5, #dce7fb);
+}
+
+.explorer-sidebar h3 {
+    margin: 0 0 8px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.9);
+    color: #164393;
+    font-size: 0.82rem;
+}
+
+.explorer-sidebar p {
+    margin: 0 0 10px;
+    font-size: 0.74rem;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(120px, 1fr));
+    gap: 15px;
+    align-content: start;
+    padding: 20px;
+}
+
+.photo-card {
+    display: grid;
+    gap: 7px;
+    padding: 7px;
+    border: 1px solid transparent;
+    background: transparent;
+    cursor: pointer;
+    text-align: center;
+}
+
+.photo-card:hover {
+    border-color: #316ac5;
+    background: #dce9ff;
+}
+
+.photo-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 1px solid #aaa;
+    background: #eee;
+}
+
+.photo-card span {
+    font-size: 0.72rem;
+}
+
+.viewer-content {
+    padding: 15px;
+    background: #111;
+    text-align: center;
+}
+
+.viewer-content img {
+    display: block;
+    width: 100%;
+    max-height: 58vh;
+    object-fit: contain;
+    background: #fff;
+}
+
+.viewer-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding-top: 13px;
+    color: #fff;
+}
+
+
+/* JOGOS */
+
+.games-content {
+    padding: 25px;
+    background: #fff;
+}
+
+.games-banner {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px;
+    border-radius: 8px;
+    color: #fff;
+    background: linear-gradient(135deg, #5160b7, #ad4ca1);
+}
+
+.games-banner > span {
+    font-size: 3rem;
+}
+
+.games-banner h3,
+.games-banner p {
+    margin: 0;
+}
+
+.game-suggestions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.game-suggestions article {
+    padding: 14px;
+    border: 1px solid #b5b5b5;
+    background: #f7f7f7;
+    text-align: center;
+}
+
+.game-suggestions article > span {
+    font-size: 2rem;
+}
+
+.game-suggestions p {
+    font-size: 0.76rem;
+    line-height: 1.4;
+}
+
+.games-note {
+    margin-bottom: 0;
+    color: #555;
+    text-align: center;
+}
+
+
+/* RSVP */
+
+.rsvp-content {
+    min-height: 290px;
+    padding: 30px;
+    background: #fff;
+    text-align: center;
+}
+
+.question-icon {
+    font-size: 3.2rem;
+}
+
+.rsvp-content h3 {
+    margin: 8px 0;
+    color: #174ea6;
+    font-size: 1.6rem;
+}
+
+.rsvp-buttons {
+    position: relative;
+    display: flex;
+    min-height: 75px;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.decline-button {
+    position: relative;
+    transition: transform 180ms ease;
+}
+
+.decline-message {
+    min-height: 22px;
+    margin: 10px 0 0;
+    color: #b22a2a;
+    font-weight: 700;
+}
+
+
+/* ORKUT */
+
+.orkut-page {
+    display: grid;
+    grid-template-columns: 185px 1fr;
+    gap: 12px;
+    min-height: 450px;
+    padding: 15px;
+    background: #d7e4f7;
+}
+
+.orkut-profile,
+.orkut-card {
+    border-radius: 7px;
+    background: #fff;
+}
+
+.orkut-profile {
+    padding: 14px;
+    text-align: center;
+}
+
+.orkut-avatar {
+    display: grid;
+    width: 120px;
+    height: 120px;
+    margin: auto;
+    place-items: center;
+    border: 5px solid #e6e6e6;
+    background: linear-gradient(145deg, #fff58a, #ff62ac);
+    color: #86205d;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.orkut-profile h3 {
+    margin: 10px 0 2px;
+    color: #3455a5;
+}
+
+.orkut-profile p {
+    margin: 0 0 15px;
+    color: #777;
+}
+
+.orkut-profile dl {
+    margin: 0;
+    font-size: 0.72rem;
+    text-align: left;
+}
+
+.orkut-profile dl div {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    margin-bottom: 6px;
+}
+
+.orkut-profile dd {
+    margin: 0;
+}
+
+.orkut-main {
+    display: grid;
+    gap: 12px;
+}
+
+.orkut-card {
+    padding: 15px;
+}
+
+.orkut-card h3 {
+    margin: 0 0 10px;
+    color: #3455a5;
+    font-size: 1rem;
+}
+
+.orkut-intro {
+    line-height: 1.5;
+}
+
+.orkut-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    color: #d6a100;
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+.communities {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.communities span {
+    padding: 9px;
+    border-radius: 5px;
+    color: #38599b;
+    background: #edf2fb;
+    font-size: 0.76rem;
+}
+
+
+/* MSN */
+
+.msn-content {
+    padding: 20px;
+    background: linear-gradient(to bottom, #eef7ff, #fff);
+}
+
+.msn-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #b8d4ec;
+}
+
+.msn-avatar {
+    display: grid;
+    width: 62px;
+    height: 62px;
+    place-items: center;
+    border: 3px solid #fff;
+    outline: 1px solid #9bbbd9;
+    background: linear-gradient(145deg, #fff58a, #ff62ac);
+    color: #86205d;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.msn-user p {
+    margin: 4px 0 0;
+    color: #777;
+    font-size: 0.75rem;
+}
+
+.msn-chat {
+    min-height: 230px;
+    margin: 16px 0;
+    padding: 14px;
+    border: 1px solid #b7cce2;
+    background: #fff;
+}
+
+.msn-chat p {
+    margin: 0 0 5px;
+    color: #34599a;
+    font-size: 0.75rem;
+}
+
+.chat-bubble {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+
+/* WINAMP */
+
+.winamp-window {
+    width: min(470px, calc(100% - 28px));
+    border-color: #383838;
+    background: #222;
+}
+
+.dark-titlebar {
+    background: linear-gradient(to bottom, #4d4d4d, #171717);
+}
+
+.winamp-content {
+    padding: 15px;
+    color: #74ff4d;
+    background: #202020;
+}
+
+.winamp-display {
+    display: grid;
+    grid-template-columns: 45px 1fr 60px;
+    gap: 8px;
+    align-items: center;
+    padding: 12px;
+    border: 2px inset #555;
+    background: #050505;
+    font-family: "Courier New", monospace;
+}
+
+.winamp-display p {
+    overflow: hidden;
+    margin: 0;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.equalizer {
+    display: flex;
+    height: 55px;
+    align-items: end;
+    gap: 5px;
+    margin: 12px 0;
+    padding: 6px;
+    border: 2px inset #555;
+    background: #080808;
+}
+
+.equalizer span {
+    width: 11%;
+    background: linear-gradient(to top, #64ff32, #f3e632, #f05224);
+    animation: equalizer 900ms ease-in-out infinite alternate;
+}
+
+.equalizer span:nth-child(2n) { animation-delay: 150ms; }
+.equalizer span:nth-child(3n) { animation-delay: 300ms; }
+
+@keyframes equalizer {
+    from { height: 20%; }
+    to { height: 95%; }
+}
+
+.winamp-controls {
+    display: flex;
+    gap: 6px;
+}
+
+.winamp-controls button {
+    flex: 1;
+    padding: 8px;
+    border: 2px outset #666;
+    color: #fff;
+    background: #333;
+    cursor: pointer;
+}
+
+.winamp-content > p {
+    margin-bottom: 0;
+    color: #ccc;
+    font-size: 0.75rem;
+}
+
+
+/* INFORMAÇÕES */
+
+.info-content {
+    padding: 20px;
+    background: #fff;
+}
+
+.info-row {
+    display: flex;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.info-row > span {
+    font-size: 2rem;
+}
+
+.info-row strong,
+.info-row p {
+    margin: 0;
+}
+
+.info-row p {
+    margin-top: 5px;
+    color: #555;
+}
+.winamp-play-button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: 2px outset #777;
+    color: #fff;
+    background: #333;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.winamp-play-button:hover {
+    background: #444;
+}
+
+.spotify-player-container {
+    margin-top: 14px;
+    overflow: hidden;
+    border: 2px inset #555;
+    border-radius: 10px;
+    background: #111;
+}
+
+.spotify-player-container iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+}

@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#245edb">
+    <meta
+        name="description"
+        content="Convite de aniversário de 30 anos da Ingrid, com tema Windows XP e anos 2000."
+    >
+
+    <title>Ingrid 30 anos</title>
+    <link rel="icon" href="assets/photos/birthday-cake-icon.png"/>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- TELA DE INICIALIZAÇÃO -->
+    <section id="boot-screen" class="boot-screen">
+        <div class="boot-box">
+            <p class="microsoft">Microsoft</p>
+
+            <h1>
+                Windows
+                <span>XP</span>
+            </h1>
+
+            <p class="birthday-edition">Birthday Edition</p>
+
+            <div class="boot-loader">
+                <span></span>
+            </div>
+
+            <p class="boot-status">Carregando memórias dos anos 2000...</p>
+        </div>
+    </section>
+
+    <!-- TELA DE BOAS-VINDAS -->
+    <section id="welcome-screen" class="welcome-screen" aria-hidden="true">
+        <div class="welcome-content">
+            <div class="welcome-avatar">30</div>
+
+            <div>
+                <p>Carregando perfil...</p>
+                <h2>Ingrid</h2>
+                <strong>Bem-vinde à festa!</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESKTOP -->
+    <main id="desktop" class="desktop" aria-hidden="true">
+        <div class="desktop-brand">
+            <p>18 de julho • 19h</p>
+            <h1>Ingrid 30.exe</h1>
+            <span>Uma noite de nostalgia, jogos e bolo.</span>
+        </div>
+
+        <section class="desktop-icons" aria-label="Ícones do convite">
+            <button class="desktop-icon" data-open-window="invite-window">
+                <span class="folder-icon icon-box">🎂</span>
+                <span>Convite</span>
+            </button>
+
+            <button class="desktop-icon" data-open-window="photos-window">
+                <span class="photo-icon icon-box">📷</span>
+                <span>Minhas fotos</span>
+            </button>
+
+            <button class="desktop-icon" data-open-window="games-window">
+                <span class="game-icon icon-box">🎲</span>
+                <span>Jogos</span>
+            </button>
+
+            <button class="desktop-icon" data-open-window="rsvp-window">
+                <span class="message-icon icon-box">💬</span>
+                <span>Confirmar presença</span>
+            </button>
+
+            <button class="desktop-icon" data-open-window="orkut-window">
+                <span class="orkut-icon icon-box">🦋</span>
+                <span>Orkut</span>
+            </button>
+
+            <button class="desktop-icon" data-open-window="msn-window">
+                <span class="msn-icon icon-box">👥</span>
+                <span>MSN</span>
+            </button>
+
+            <button class="desktop-icon" data-open-window="music-window">
+                <span class="music-icon icon-box">💿</span>
+                <span>Playlist 2000</span>
+            </button>
+
+            <button class="desktop-icon" data-open-window="info-window">
+                <span class="info-icon icon-box">📁</span>
+                <span>Informações</span>
+            </button>
+        </section>
+
+        <!-- JANELA: NOVO CONVITE -->
+        <article
+            id="mail-window"
+            class="xp-window centered-window"
+            data-window
+            aria-labelledby="mail-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>📨</span>
+                    <h2 id="mail-title">Nova mensagem</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="minimize-button" data-minimize aria-label="Minimizar">_</button>
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <nav class="window-menu">
+                <span>Arquivo</span>
+                <span>Editar</span>
+                <span>Exibir</span>
+                <span>Ajuda</span>
+            </nav>
+
+            <div class="mail-content">
+                <dl class="mail-header">
+                    <div>
+                        <dt>De:</dt>
+                        <dd>Ingrid</dd>
+                    </div>
+
+                    <div>
+                        <dt>Assunto:</dt>
+                        <dd>Você recebeu um convite 🎉</dd>
+                    </div>
+
+                    <div>
+                        <dt>Data:</dt>
+                        <dd>18/07 às 19h</dd>
+                    </div>
+                </dl>
+
+                <div class="mail-body">
+                    <p>Oi! Tem uma mensagem especial esperando por você.</p>
+
+                    <button
+                        class="xp-primary-button"
+                        data-open-window="invite-window"
+                        data-close-parent
+                    >
+                        Abrir convite
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <!-- JANELA: CONVITE -->
+        <article
+            id="invite-window"
+            class="xp-window large-window"
+            data-window
+            hidden
+            aria-labelledby="invite-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>🎂</span>
+                    <h2 id="invite-title">Convite de aniversário</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="minimize-button" data-minimize aria-label="Minimizar">_</button>
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <nav class="window-menu">
+                <span>Arquivo</span>
+                <span>Editar</span>
+                <span>Exibir</span>
+                <span>Favoritos</span>
+                <span>Ajuda</span>
+            </nav>
+
+            <div class="invite-content">
+                <div class="invite-sidebar">
+                    <div class="sidebar-card">
+                        <strong>Detalhes da festa</strong>
+
+                        <p>📅 18 de julho</p>
+                        <p>🕗 19h</p>
+                        <p>🎲 Traga um jogo</p>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <strong>Status</strong>
+                        <p class="online-status">● Ingrid está online</p>
+                    </div>
+                </div>
+
+                <div class="invite-main">
+                    <p class="invite-kicker">VOCÊ FOI CONVOCADE</p>
+
+                    <h3>Ingrid faz 30!</h3>
+
+                    <p>
+                        Finalmente chegaram os 30 e eu quero comemorar essa data
+                        com pessoas especiais.
+                    </p>
+
+                    <p>
+                        Vai ter nostalgia dos anos 2000, conversa, comida,
+                        risadas e uma noite inteira de jogos.
+                    </p>
+
+                    <div class="important-box">
+                        <strong>Missão do convidado:</strong>
+                        <span>
+                            se puder, leve um jogo de tabuleiro, cartas, Uno,
+                            baralho ou qualquer outro jogo divertido. <p></p>
+                            venha vestide dos anos 2000 hein
+                        </span>
+                    </div>
+
+                    <div class="invite-actions">
+                        <button
+                            class="xp-primary-button"
+                            data-open-window="rsvp-window"
+                        >
+                            Confirmar presença
+                        </button>
+
+                        <button
+                            class="xp-secondary-button"
+                            data-open-window="info-window"
+                        >
+                            Ver informações
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- JANELA: FOTOS -->
+        <article
+            id="photos-window"
+            class="xp-window large-window"
+            data-window
+            hidden
+            aria-labelledby="photos-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>📷</span>
+                    <h2 id="photos-title">Minhas imagens</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="minimize-button" data-minimize aria-label="Minimizar">_</button>
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <nav class="window-menu">
+                <span>Arquivo</span>
+                <span>Editar</span>
+                <span>Exibir</span>
+                <span>Apresentação de slides</span>
+            </nav>
+
+            <div class="explorer-layout">
+                <aside class="explorer-sidebar">
+                    <h3>Tarefas de imagem</h3>
+                    <p>🖼️ Exibir como apresentação</p>
+                    <p>📁 Copiar imagens</p>
+                    <p>💿 Gravar em CD</p>
+
+                    <h3>Detalhes</h3>
+                    <p>Álbum: 30 anos</p>
+                    <p>Arquivos: 7 fotos</p>
+                </aside>
+
+                <div class="photo-grid">
+                    <button class="photo-card" data-photo-index="0">
+                        <img src="assets/photos/foto bebê.JPEG" alt="Espaço para foto de bebê">
+                        <span>eu bebê (mesma cara)</span>
+                    </button>
+
+                    <button class="photo-card" data-photo-index="1">
+                        <img src="assets/photos/foto primeira infância.JPEG" alt="Espaço para foto de criança">
+                        <span>gosto muito de você leãozinho</span>
+                    </button>
+
+                    <button class="photo-card" data-photo-index="2">
+                        <img src="assets/photos/foto pai e mãe.JPEG" alt="Espaço para foto de família">
+                        <span>eu papai e mamãe</span>
+                    </button>
+                    <button class="photo-card" data-photo-index="4">
+                        <img src="assets/photos/eu estilo junior banheira de miojo.png" alt="Espaço para foto divertida">
+                        <span>eu estilo junior banheira de miojo</span>
+                    </button>
+
+                    <button class="photo-card" data-photo-index="5">
+                        <img src="assets/photos/rata de química.JPG" alt="Espaço para foto na escola">
+                        <span>traumas de escola (ensinando química)</span>
+                    </button>
+                    <button class="photo-card" data-photo-index="6">
+                        <img src="assets/photos/tocando violão.jpg" alt="Espaço para foto tocando">
+                        <span>minha garganta estranha</span>
+                    </button>
+                    <button class="photo-card" data-photo-index="3">
+                        <img src="assets/photos/trabaiando.JPEG" alt="Espaço para foto atual">
+                        <span>trabaio</span>
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <!-- VISUALIZADOR DE FOTO -->
+        <article
+            id="photo-viewer"
+            class="xp-window photo-viewer"
+            data-window
+            hidden
+            aria-labelledby="photo-viewer-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>🖼️</span>
+                    <h2 id="photo-viewer-title">fotos da vida</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <div class="viewer-content">
+                <img id="viewer-image" src="assets/photos/foto-1.svg" alt="Foto selecionada">
+
+                <div class="viewer-controls">
+                    <button id="previous-photo" class="xp-secondary-button">◀ Anterior</button>
+                    <span id="photo-counter">1 de 6</span>
+                    <button id="next-photo" class="xp-secondary-button">Próxima ▶</button>
+                </div>
+            </div>
+        </article>
+
+        <!-- JANELA: JOGOS -->
+        <article
+            id="games-window"
+            class="xp-window medium-window"
+            data-window
+            hidden
+            aria-labelledby="games-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>🎲</span>
+                    <h2 id="games-title">central de jogos</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="minimize-button" data-minimize aria-label="Minimizar">_</button>
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <div class="games-content">
+                <div class="games-banner">
+                    <span>🎮</span>
+                    <div>
+                        <h3>Missão especial</h3>
+                        <p>Leve um jogo para compartilhar com a galera.</p>
+                    </div>
+                </div>
+
+                <div class="game-suggestions">
+                    <article>
+                        <span>🃏</span>
+                        <strong>Cartas</strong>
+                        <p>Uno, baralho, Coup, Dobble...</p>
+                    </article>
+
+                    <article>
+                        <span>🎲</span>
+                        <strong>Tabuleiro</strong>
+                        <p>Banco Imobiliário, Dixit, Perfil...</p>
+                    </article>
+
+                    <article>
+                        <span>😂</span>
+                        <strong>Qualquer outro</strong>
+                        <p>Vale jogo rápido, cooperativo ou competitivo.</p>
+                    </article>
+                </div>
+
+                <p class="games-note">
+                    Não é obrigatório, mas quanto mais jogos, melhor!
+                </p>
+            </div>
+        </article>
+
+        <!-- JANELA: CONFIRMAÇÃO -->
+        <article
+            id="rsvp-window"
+            class="xp-window medium-window"
+            data-window
+            hidden
+            aria-labelledby="rsvp-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>💬</span>
+                    <h2 id="rsvp-title">Confirmar presença</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <div class="rsvp-content">
+                <div class="question-icon">❓</div>
+
+                <h3>Você vai comemorar comigo?</h3>
+
+                <p>
+                    Ao confirmar, o WhatsApp abrirá com uma mensagem pronta.
+                </p>
+
+                <div class="rsvp-buttons">
+                    <a
+                        id="whatsapp-button"
+                        class="xp-primary-button whatsapp-link"
+                        href="#"
+                        target="_blank"
+                        rel="noopener"
+                    >
+                        Sim, eu vou! 💚
+                    </a>
+
+                    <button id="decline-button" class="xp-secondary-button decline-button">
+                        Não vou
+                    </button>
+                </div>
+
+                <p id="decline-message" class="decline-message" aria-live="polite"></p>
+            </div>
+        </article>
+
+        <!-- JANELA: ORKUT -->
+        <article
+            id="orkut-window"
+            class="xp-window large-window"
+            data-window
+            hidden
+            aria-labelledby="orkut-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>🦋</span>
+                    <h2 id="orkut-title">orkut - perfil da Ingrid</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="minimize-button" data-minimize aria-label="Minimizar">_</button>
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <div class="orkut-page">
+                <aside class="orkut-profile">
+                    <div class="orkut-avatar">30</div>
+                    <h3>Ingrid</h3>
+                    <p>Brasil</p>
+
+                    <dl>
+                        <div><dt>idade:</dt><dd>quase 30</dd></div>
+                        <div><dt>humor:</dt><dd>festivo</dd></div>
+                        <div><dt>status:</dt><dd>online</dd></div>
+                    </dl>
+                </aside>
+
+                <section class="orkut-main">
+                    <div class="orkut-card">
+                        <h3>Ingrid</h3>
+                        <p class="orkut-intro">
+                            Quem sou eu: sobrevivente do MSN, Orkut, lan house,
+                            MP3 e internet discada.
+                        </p>
+
+                        <div class="orkut-stats">
+                            <span>confiável<br>★★★★★</span>
+                            <span>legal<br>★★★★★</span>
+                            <span>sexy<br>★★★★★</span>
+                        </div>
+                    </div>
+
+                    <div class="orkut-card">
+                        <h3>comunidades</h3>
+
+                        <div class="communities">
+                            <span>Eu sobrevivi aos anos 2000</span>
+                            <span>Eu amo bolo</span>
+                            <span>Eu levo jogo para a festa</span>
+                            <span>Eu vou no aniversário da Ingrid</span>
+                        </div>
+                    </div>
+
+                    <div class="orkut-card">
+                        <h3>scraps</h3>
+                        <p><strong>Você:</strong> Confirmo presença! Nos vemos dia 18 🎉</p>
+                    </div>
+                </section>
+            </div>
+        </article>
+
+        <!-- JANELA: MSN -->
+        <article
+            id="msn-window"
+            class="xp-window medium-window"
+            data-window
+            hidden
+            aria-labelledby="msn-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>👥</span>
+                    <h2 id="msn-title">Windows Live Messenger</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="minimize-button" data-minimize aria-label="Minimizar">_</button>
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <div class="msn-content">
+                <div class="msn-user">
+                    <div class="msn-avatar">30</div>
+                    <div>
+                        <strong>Ingrid (Disponível)</strong>
+                        <p>♪ chega logo dia 18...</p>
+                    </div>
+                </div>
+
+                <div class="msn-chat">
+                    <p><strong>Ingrid diz:</strong></p>
+                    <div class="chat-bubble">
+                        Oiiiii! Dia 18/07, às 19h, vou comemorar meus 30 anos.
+                    </div>
+
+                    <p><strong>Ingrid diz:</strong></p>
+                    <div class="chat-bubble">
+                        Se puder, leva um jogo. E não esquece de confirmar presença!
+                    </div>
+                </div>
+
+                <button
+                    class="xp-primary-button"
+                    data-open-window="rsvp-window"
+                >
+                    Responder no WhatsApp
+                </button>
+            </div>
+        </article>
+
+        <!-- JANELA: MÚSICA -->
+        <article
+            id="music-window"
+            class="xp-window winamp-window"
+            data-window
+            hidden
+            aria-labelledby="music-title"
+        >
+            <header class="window-titlebar dark-titlebar">
+                <div>
+                    <span>💿</span>
+                    <h2 id="music-title">WINAMP</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <div class="winamp-content">
+    <div class="winamp-display">
+        <span>01</span>
+        <p>PLAYLIST_ANOS_2000.MP3</p>
+        <strong>30 ANOS</strong>
+    </div>
+
+    <div class="equalizer" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <button
+        id="show-spotify-player"
+        class="winamp-play-button"
+        type="button"
+    >
+        ▶ Abrir playlist
+    </button>
+
+    <div id="spotify-player-container" class="spotify-player-container" hidden>
+        <iframe
+            id="spotify-player"
+            title="Playlist anos 2000"
+            width="100%"
+            height="352"
+            frameborder="0"
+            allowfullscreen
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <p id="music-message">
+        Clique em abrir playlist para começar.
+    </p>
+</div>
+        </article>
+
+        <!-- JANELA: INFORMAÇÕES -->
+        <article
+            id="info-window"
+            class="xp-window medium-window"
+            data-window
+            hidden
+            aria-labelledby="info-title"
+        >
+            <header class="window-titlebar">
+                <div>
+                    <span>📁</span>
+                    <h2 id="info-title">Informações da festa</h2>
+                </div>
+
+                <div class="window-controls">
+                    <button class="minimize-button" data-minimize aria-label="Minimizar">_</button>
+                    <button class="close-button" data-close aria-label="Fechar">×</button>
+                </div>
+            </header>
+
+            <div class="info-content">
+                <div class="info-row">
+                    <span>📅</span>
+                    <div>
+                        <strong>Data</strong>
+                        <p>18 de julho</p>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <span>🕗</span>
+                    <div>
+                        <strong>Horário</strong>
+                        <p>19h</p>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <span>📍</span>
+                    <div>
+                        <strong>Local</strong>
+                        <p>Rua Doutor Frederico Steidel, 193 - Vila Buarque</p>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <span>🎲</span>
+                    <div>
+                        <strong>O que levar</strong>
+                        <p>Se puder, leve um jogo.</p>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- MENU INICIAR -->
+        <aside id="start-menu" class="start-menu" hidden>
+            <div class="start-user">
+                <div>30</div>
+                <strong>Ingrid</strong>
+            </div>
+
+            <div class="start-menu-links">
+                <button data-open-window="invite-window">🎂 Convite</button>
+                <button data-open-window="photos-window">📷 Minhas fotos</button>
+                <button data-open-window="games-window">🎲 Jogos</button>
+                <button data-open-window="rsvp-window">💬 Confirmar presença</button>
+            </div>
+
+            <footer>
+                <span>Desligar o computador</span>
+                <span>🔴</span>
+            </footer>
+        </aside>
+
+        <!-- BARRA DE TAREFAS -->
+        <footer class="taskbar">
+            <button id="start-button" class="start-button">
+                <span class="windows-symbol">▰</span>
+                iniciar
+            </button>
+
+            <div id="task-buttons" class="task-buttons"></div>
+
+            <div class="system-tray">
+                <span>🔊 📶</span>
+                <time id="clock">20:00</time>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
